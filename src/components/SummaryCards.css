@@ -1,0 +1,23 @@
+.summary-container {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+  justify-content: space-between;
+}
+.card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  color: white;
+}
+.total {
+  background-color: #2563eb;
+}
+.active {
+  background-color: #16a34a;
+}
+.inactive {
+  background-color: #dc2626;
+}
+
